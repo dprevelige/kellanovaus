@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "projectType": "doc"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.kellanovaus.com/us/en/home.html"
+      ],
+      "description": "Kellanova US homepage with hero, brand showcase, and corporate content",
+      "blocks": [
+        {
+          "name": "hero",
+          "instances": ["main .markuptext:nth-child(1) .container-fluid > .row"]
+        },
+        {
+          "name": "cards-brand-logos",
+          "instances": ["main .markuptext:nth-child(2) .container-fluid"]
+        },
+        {
+          "name": "hero-reversed",
+          "instances": ["main .markuptext:nth-child(3) .container-fluid > .row"]
+        },
+        {
+          "name": "cards-tiles",
+          "instances": ["main .markuptext:nth-child(4) .container-fluid > .row.three-tiles"]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1-hero",
+          "name": "Hero Section",
+          "selector": "main .markuptext:nth-child(1)",
+          "style": null,
+          "blocks": ["hero"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2-brands",
+          "name": "Brands Showcase Section",
+          "selector": "main .markuptext:nth-child(2)",
+          "style": "purple",
+          "blocks": ["cards-brand-logos"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3-coupons",
+          "name": "Coupons CTA Section",
+          "selector": "main .markuptext:nth-child(3)",
+          "style": "royal-blue",
+          "blocks": ["hero-reversed"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4-tiles",
+          "name": "Three Tiles Section",
+          "selector": "main .markuptext:nth-child(4)",
+          "style": null,
+          "blocks": ["cards-tiles"],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}
