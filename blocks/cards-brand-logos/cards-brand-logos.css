@@ -1,0 +1,83 @@
+.cards-brand-logos {
+  padding: var(--spacing-l) var(--spacing-s);
+  text-align: center;
+}
+
+.cards-brand-logos ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-s);
+  max-width: 500px;
+  margin: 0 auto var(--spacing-l);
+}
+
+.cards-brand-logos ul li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white);
+  border-radius: 12px;
+  padding: var(--spacing-s);
+  aspect-ratio: 1;
+}
+
+.cards-brand-logos ul li:last-child {
+  grid-column: 1 / -1;
+  aspect-ratio: unset;
+  background: none;
+  padding: var(--spacing-s) 0;
+}
+
+.cards-brand-logos .cards-brand-logos-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.cards-brand-logos .cards-brand-logos-image picture {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cards-brand-logos .cards-brand-logos-image picture img {
+  max-width: 80px;
+  max-height: 80px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.cards-brand-logos .cards-brand-logos-body a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-white);
+  color: var(--color-purple);
+  font-weight: 700;
+  font-size: var(--body-font-size-m);
+  padding: 16px 32px;
+  border-radius: var(--button-border-radius);
+  text-decoration: none;
+  transition: var(--button-transition);
+}
+
+.cards-brand-logos .cards-brand-logos-body a:hover {
+  background-color: var(--color-yellow);
+  color: var(--color-black);
+}
+
+@media (width >= 900px) {
+  .cards-brand-logos ul {
+    max-width: 600px;
+  }
+
+  .cards-brand-logos .cards-brand-logos-image picture img {
+    max-width: 100px;
+    max-height: 100px;
+  }
+}

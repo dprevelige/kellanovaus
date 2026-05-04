@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.kellanovaus.com/us/en/home.html",
+  "path": "us/en/home",
+  "timestamp": "2026-05-04T16:18:05.318Z",
+  "title": "Kellanova US | Homepage",
+  "template": "homepage",
+  "blocks": [
+    "hero",
+    "cards-brand-logos",
+    "hero-reversed",
+    "cards-tiles"
+  ]
+}
